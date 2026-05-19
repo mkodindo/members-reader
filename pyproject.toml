@@ -1,0 +1,11 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "members-reader"
+version = "0.1.0"
+description = "Load, search, filter, and export member data from CSV files."
+readme = "README.md"
+requires-python = ">=3.7"
+license = { text = "MIT" }
